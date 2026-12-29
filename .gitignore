@@ -1,0 +1,15 @@
+# Local secrets & runtime state (never commit)
+.env
+.env.*
+!.env.example
+config.json
+credentials.json
+state.json
+state.lock
+logs/
+*.log
+
+# Node / OS artifacts
+node_modules/
+.DS_Store
+Thumbs.db

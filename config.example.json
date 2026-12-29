@@ -1,0 +1,22 @@
+{
+  "enabled": true,
+  "telegram_chat_id": "-1001234567890",
+  "telegram_timeout_seconds": 5,
+  "dedupe_window_seconds": 15,
+  "notify_after_seconds": 0,
+  "notify_on_start": false,
+  "notify_on_cancel": false,
+  "notify_on_ui_prompt": true,
+  "ui_prompt_min_elapsed_seconds": 0,
+  "ui_prompt_debounce_seconds": 60,
+  "notify_in_print_mode": true,
+  "include_model": true,
+  "include_cwd": true,
+  "include_host": true,
+  "include_mode": true,
+  "include_session_title": true,
+  "include_response": true,
+  "response_max_chars": 2500,
+  "include_error_summary": true,
+  "error_max_chars": 300
+}

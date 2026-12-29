@@ -1,0 +1,37 @@
+{
+  "name": "pi-telegram-notify",
+  "version": "1.0.0",
+  "description": "Zero-dependency Pi extension package that sends concise, secret-safe Telegram notifications when agent runs settle or wait for user input.",
+  "license": "MIT",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "telegram",
+    "notifications"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/madpower2000/pi-telegram-notify.git"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/index.ts"
+    ],
+    "changelogPath": "./CHANGELOG.md"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-agent-core": "*",
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts",
+    "configure": "node scripts/configure.ts",
+    "status": "node scripts/status.ts",
+    "test:notify": "node scripts/test_notification.ts"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  }
+}
