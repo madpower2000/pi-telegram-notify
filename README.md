@@ -63,6 +63,17 @@ To try it for a single invocation without adding it to `~/.pi/agent/settings.jso
 pi -e /path/to/pi-telegram-notify/extensions/index.ts
 ```
 
+### Non-Interactive / Stripped CLI Delegation (`--no-extensions`)
+
+If you invoke Pi as a stripped external CLI subagent with `--no-extensions` (which disables auto-discovered user packages and built-in extensions), explicit `-e` paths still load. Pass `-e` to keep Telegram notifications active with zero tools or prompt overhead:
+
+```bash
+pi -p \
+  --no-extensions --no-mcp --no-skills --no-prompt-templates --offline \
+  -e /path/to/pi-telegram-notify/extensions/index.ts \
+  "Your task prompt..."
+```
+
 To remove it later:
 
 ```bash
